@@ -6,10 +6,14 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+<<<<<<< HEAD
     base: '/My-portfolio/',
 
     plugins: [
     
+=======
+    plugins: [
+>>>>>>> 50623a2baf575e677780ce6ded91e0883755112c
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
